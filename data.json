@@ -203,65 +203,65 @@
     },
     "stale": true,
     "schema_version": 1,
-    "generated_at_utc": "2026-12-10T22:03:38.256388Z",
+    "generated_at_utc": "2026-12-11T11:41:22.069574Z",
     "sections": {
       "standings": {
         "status": "ok",
         "source": "espn_api",
-        "fetched_at_utc": "2026-12-10T22:03:38.256404Z",
-        "last_ok_at_utc": "2026-12-10T22:03:38.256404Z"
+        "fetched_at_utc": "2026-12-11T11:41:22.069589Z",
+        "last_ok_at_utc": "2026-12-11T11:41:22.069589Z"
       },
       "schedule": {
         "status": "stale",
         "source": "espn_api+lkg",
-        "fetched_at_utc": "2026-12-10T22:03:38.256408Z",
+        "fetched_at_utc": "2026-12-11T11:41:22.069592Z",
         "last_ok_at_utc": "2026-10-10T23:43:00.189828Z"
       },
       "scoreboard": {
         "status": "ok",
         "source": "espn_api",
-        "fetched_at_utc": "2026-12-10T22:03:38.256410Z",
-        "last_ok_at_utc": "2026-12-10T22:03:38.256410Z"
+        "fetched_at_utc": "2026-12-11T11:41:22.069595Z",
+        "last_ok_at_utc": "2026-12-11T11:41:22.069595Z"
       },
       "boxscores": {
         "status": "stale",
         "source": "espn_api",
-        "fetched_at_utc": "2026-12-10T22:03:38.256413Z",
+        "fetched_at_utc": "2026-12-11T11:41:22.069597Z",
         "last_ok_at_utc": "2026-04-28T06:17:53.769687Z",
         "error": "no_completed_game_found"
       },
       "players": {
         "status": "disabled",
         "source": "none",
-        "fetched_at_utc": "2026-12-10T22:03:38.256415Z",
+        "fetched_at_utc": "2026-12-11T11:41:22.069599Z",
         "last_ok_at_utc": "2026-02-24T17:51:48.566416Z",
         "reason": "no_compliant_source"
       },
       "draft": {
         "status": "ok",
         "source": "espn_api+odds_table+manual_override",
-        "fetched_at_utc": "2026-12-10T22:03:38.256418Z",
-        "last_ok_at_utc": "2026-12-10T22:03:38.256597Z",
+        "fetched_at_utc": "2026-12-11T11:41:22.069602Z",
+        "last_ok_at_utc": "2026-12-11T11:41:22.069770Z",
         "reason": null
       },
       "videos": {
         "status": "ok",
         "source": "youtube_embed_official",
-        "fetched_at_utc": "2026-12-10T22:03:38.256419Z",
-        "last_ok_at_utc": "2026-12-10T22:03:38.256419Z"
+        "fetched_at_utc": "2026-12-11T11:41:22.069604Z",
+        "last_ok_at_utc": "2026-12-11T11:41:22.069604Z"
       },
       "whatYouMissed": {
         "status": "stale",
         "source": "espn_api+lkg",
-        "fetched_at_utc": "2026-12-10T22:03:38.256422Z",
+        "fetched_at_utc": "2026-12-11T11:41:22.069607Z",
         "last_ok_at_utc": "2026-04-27T00:04:58.162360Z",
         "error": "no_completed_game_found"
       },
       "pickProtection": {
         "status": "ok",
         "source": "static",
-        "fetched_at_utc": "2026-12-10T22:03:38.256424Z",
-        "last_ok_at_utc": "2026-12-10T22:03:38.256424Z"
+        "fetched_at_utc": "2026-12-11T11:41:22.069610Z",
+        "last_ok_at_utc": "2026-12-11T11:41:22.069610Z"
       }
     },
     "requirements": {
